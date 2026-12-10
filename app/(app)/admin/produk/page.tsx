@@ -1,9 +1,10 @@
-"use client";
-export default function Page() {
+import ProductsAdmin from "@/components/admin/ProductsAdmin";
+
+export default function AdminProdukPage() {
   return (
-    <div className="glass-card p-6">
+    <div className="space-y-3">
       <h1 className="text-xl font-black">Produk</h1>
-      <p className="mt-2 text-sm text-[var(--muted)]">Panel admin — produk.</p>
+      <ProductsAdmin />
     </div>
   );
 }
