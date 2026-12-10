@@ -1,9 +1,13 @@
-"use client";
-export default function Page() {
+import OrdersAdmin from "@/components/admin/OrdersAdmin";
+
+export default function AdminOrderPage() {
   return (
-    <div className="glass-card p-6">
+    <div className="space-y-3">
       <h1 className="text-xl font-black">Orders</h1>
-      <p className="mt-2 text-sm text-[var(--muted)]">Panel admin — order.</p>
+      <p className="text-sm text-[var(--muted)]">
+        Approve, kirim stok, reject, batal. Tercatat di audit.
+      </p>
+      <OrdersAdmin />
     </div>
   );
 }
